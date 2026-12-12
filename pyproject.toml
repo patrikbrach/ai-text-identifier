@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-text-identifier"
+version = "0.1.0"
+description = "Explainable, scalable heuristics (plus optional models) for spotting AI-written text; runs in Python, DuckDB and BigQuery."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+io = ["pandas>=1.5", "pyarrow>=12"]
+duckdb = ["duckdb>=1.1", "pandas>=1.5", "pyarrow>=12"]
+bigquery = ["google-cloud-bigquery[pandas,bqstorage]>=3.11", "pandas>=1.5", "pyarrow>=12"]
+ml = ["torch>=2.1", "transformers>=4.40", "pandas>=1.5", "pyarrow>=12"]
+dev = ["pytest>=7", "duckdb>=1.1", "sqlglot>=25", "google-re2>=1.1", "pandas>=1.5", "pyarrow>=12"]
+
+[project.scripts]
+aitextid = "aitextid.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
