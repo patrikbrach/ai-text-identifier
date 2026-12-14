@@ -60,6 +60,8 @@ WHERE your_dataset.ai_score(body) >= 45
 
 Texts under ~100 words give unreliable scores.
 
+**[SIGNALS.md](SIGNALS.md)** is a cheatsheet with one example row per signal in `ai_signals`, what it matches, and how often it fires in human vs AI text.
+
 ## Accuracy
 
 Measured on the public [Human Detectors](https://github.com/jenna-russell/human_detectors) corpus

@@ -1,0 +1,31 @@
+{"signal": "chatbot_citation_markup", "example": "Sales rose 12% last year citeturn0search3 according to the annual report.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "ai_tracking_param", "example": "Full details are here: https://example.com/report?utm_source=chatgpt.com", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "ai_self_reference", "example": "As an AI language model, I don't have personal opinions on this topic.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "knowledge_cutoff", "example": "As of my last knowledge update, the bridge was still under construction.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "chatbot_wrapper", "example": "I hope this helps! Tell me if anything is unclear.", "rates": {"human": 0.0, "ai": 0.7}}
+{"signal": "sycophancy", "example": "Great question! The short answer is yes.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "placeholder_text", "example": "Please contact [Your Name] to confirm the booking.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "knowledge_gap_hedge", "example": "Information about her early life is not widely documented.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "significance_inflation", "example": "The bridge played a pivotal role in the town's growth.", "rates": {"human": 0.7, "ai": 29.3}}
+{"signal": "superficial_ing_tail", "example": "The facade was painted blue and gold, symbolizing the river and the harvest.", "rates": {"human": 2.0, "ai": 11.3}}
+{"signal": "canonical_slop_phrase", "example": "In today's fast-paced world, teams need tools that adapt.", "rates": {"human": 0.7, "ai": 6.7}}
+{"signal": "promotional_tone", "example": "Nestled in the hills, the village draws hikers every summer.", "rates": {"human": 2.0, "ai": 8.0}}
+{"signal": "challenges_and_outlook", "example": "Despite these challenges, membership grew last year.", "rates": {"human": 0.0, "ai": 2.7}}
+{"signal": "staged_signposting", "example": "Let's break this down step by step.", "rates": {"human": 2.0, "ai": 2.7}}
+{"signal": "negative_parallelism", "example": "It's not just a tool, it's a movement.", "rates": {"human": 15.3, "ai": 31.3}}
+{"signal": "copula_avoidance", "example": "The hall serves as a venue for local concerts.", "rates": {"human": 1.3, "ai": 20.0}}
+{"signal": "important_to_note", "example": "It's important to note that results may vary.", "rates": {"human": 2.0, "ai": 4.7}}
+{"signal": "summary_opener", "example": "In conclusion, the plan is affordable.", "rates": {"human": 4.7, "ai": 4.7}}
+{"signal": "vague_attribution", "example": "Experts argue that the policy will reduce costs.", "rates": {"human": 4.0, "ai": 12.0}}
+{"signal": "inline_header_list", "example": "- **Speed:** Pages load in under a second.", "note": "Also fires bold_emphasis (the bold label).", "rates": {"human": 0.0, "ai": 0.7}}
+{"signal": "markdown_heading", "example": "## Overview", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "title_case_heading", "example": "## Key Benefits And Challenges", "note": "Also fires markdown_heading (it is a heading).", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "didactic_disclaimer", "example": "Always consult a qualified professional before changing your diet.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "invisible_characters", "example": "The final\u200breport is attached.", "rates": {"human": 0.7, "ai": 0.0}}
+{"signal": "bold_emphasis", "example": "This step is **really important** for the launch.", "rates": {"human": 0.0, "ai": 15.3}}
+{"signal": "emoji_decoration", "example": "\ud83d\ude80 Launch day is Friday.", "rates": {"human": 0.0, "ai": 0.0}}
+{"signal": "stiff_connector", "example": "Moreover, the venue has free parking.", "rates": {"human": 5.3, "ai": 10.0}}
+{"signal": "rule_of_three", "example": "The course is simple, practical, and cheap.", "rates": {"human": 63.3, "ai": 64.0}}
+{"signal": "curly_quotes", "example": "She said \u201cyes\u201d without hesitation.", "rates": {"human": 96.0, "ai": 43.3}}
+{"signal": "em_dash", "example": "The result \u2014 after months of delay \u2014 was worth it.", "rates": {"human": 82.7, "ai": 47.3}}
+{"signal": "hedge_stacking", "example": "This could potentially reduce delays.", "rates": {"human": 0.0, "ai": 2.0}}
